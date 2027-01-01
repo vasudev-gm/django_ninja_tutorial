@@ -12,7 +12,7 @@ or pipenv or uv.
 
 ## UV commands to setup environment and run the project
 
-> uv venv -p 3.13 --python-preference managed
+> uv venv -p 3.14 --python-preference managed
 > uv sync
 
 ## UV command to upgrade python and packages
